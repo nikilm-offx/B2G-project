@@ -1,0 +1,31 @@
+{
+    "name": "Smart Crop Advisor",
+    "short_name": "CropAdvisor",
+    "description": "AI-powered crop advisory for rainfed smallholder farmers - SDG-15",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0f1f17",
+    "theme_color": "#1a3a2a",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": [
+        "agriculture",
+        "productivity",
+        "utilities"
+    ],
+    "lang": "en",
+    "dir": "ltr"
+}
